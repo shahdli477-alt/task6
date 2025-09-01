@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Task Example</title>
+</head>
+<body>
+
+  <button onclick="clickButton()">Click Me</button>
+  <button onclick="changeBg()">Change Background</button>
+
+  <script>
+    // print Hello every second
+    setInterval(function() {
+      console.log("Hello");
+    }, 1000);
+
+    // first button function
+    function clickButton() {
+      console.log("Button clicked!");
+      setTimeout(function() {
+        alert("Welcome");
+      }, 2000);
+    }
+
+    // background change function
+    function changeBg() {
+      document.body.style.backgroundColor = "lightblue";
+    }
+  </script>
+
+</body>
+</html>
